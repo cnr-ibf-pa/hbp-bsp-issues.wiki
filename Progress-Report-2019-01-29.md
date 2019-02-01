@@ -17,3 +17,4 @@ Closed issues:
 * 372
 * 383
 
+![Open issue distribution](https://imgur.com/Uf7zMS4)
