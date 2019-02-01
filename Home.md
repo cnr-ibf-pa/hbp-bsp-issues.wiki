@@ -1,1 +1,3 @@
-Welcome to the hbp-bsp-issues wiki! Version2
+This is the hbp-bsp-issues wiki! 
+
+Everyone can edit and add pages!
