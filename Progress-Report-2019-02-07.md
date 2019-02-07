@@ -10,4 +10,6 @@ The following tickets have been opened:
 The following tickets can be almost closed:
 
 * 333: Service Account
-* 344: Real-time Online Status HPC systems: 
+* 344: Real-time Online Status HPC systems
+
+![](https://i.imgur.com/qHe4QaU.png)
