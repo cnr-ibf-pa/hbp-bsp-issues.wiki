@@ -13,4 +13,4 @@
 
 Many items are almost 100%, but are not.  
 
-![](blob:https://imgur.com/27f4c35f-2129-4b60-ac1f-364cd36d3fb4)
+![](blob:https://imgur.com/iZaLmtY)
